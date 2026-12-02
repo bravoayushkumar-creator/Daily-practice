@@ -1,0 +1,24 @@
+public class Main{
+    public static void main(String[]args){
+        int []arr={34,56,67,683,87,90,23};
+        int even=0;
+        int odd=0;
+        for(int i=0;i<arr.length;i++){
+            if(arr[i]%2==0){
+                System.out.println("even :"+arr[i]);
+                even++;
+            }
+            else{
+                System.out.println("odd :"+arr[i]);
+                odd++;
+            }
+            
+        }
+        //for(int i=0;i<arr.length;i++){
+            //System.out.println(arr[i]);
+        //}
+        System.out.println("so the count of even and odd is ");
+        System.out.println("even  "+even);
+        System.out.println("odd  "+odd);
+    }
+}

@@ -1,0 +1,11 @@
+public class Main{
+    public static void main(String[]args){
+        int n[]={52524,34,56,67,87};
+        int sum =0;
+        for(int i=0;i<n.length;i++){
+            sum=sum+n[i];
+            
+        }
+        System.out.println(sum);
+    }
+}

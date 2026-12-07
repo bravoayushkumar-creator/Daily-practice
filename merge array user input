@@ -1,0 +1,51 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter first array size:");
+        int n1 = sc.nextInt();
+
+        System.out.println("Enter second array size:");
+        int n2 = sc.nextInt();
+
+        int arr1[] = new int[n1];
+        int arr2[] = new int[n2];
+
+        System.out.println("Enter first array elements:");
+
+        for (int i = 0; i < arr1.length; i++) {
+            arr1[i] = sc.nextInt();
+        }
+
+        System.out.println("Enter second array elements:");
+
+        for (int i = 0; i < arr2.length; i++) {
+            arr2[i] = sc.nextInt();
+        }
+
+        int arr3[] = new int[n1 + n2];
+
+        int j = 0;
+
+        // Copy first array
+        for (int i = 0; i < arr1.length; i++) {
+            arr3[j] = arr1[i];
+            j++;
+        }
+
+        // Copy second array
+        for (int i = 0; i < arr2.length; i++) {
+            arr3[j] = arr2[i];
+            j++;
+        }
+
+        System.out.println("Merged Array:");
+
+        for (int i = 0; i < arr3.length; i++) {
+            System.out.print(arr3[i] + " ");
+        }
+    }
+}

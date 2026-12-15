@@ -1,0 +1,51 @@
+
+class Student {
+
+    // Private data members
+    private int id;
+    private String name;
+    private double marks;
+
+    // Setter methods
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setMarks(double marks) {
+        this.marks = marks;
+    }
+
+    // Getter methods
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public double getMarks() {
+        return marks;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Student s = new Student();
+
+        // Setting values
+        s.setId(101);
+        s.setName("Ayush");
+        s.setMarks(85.5);
+
+        // Getting values
+        System.out.println("Student ID: " + s.getId());
+        System.out.println("Student Name: " + s.getName());
+        System.out.println("Student Marks: " + s.getMarks());
+    }
+}

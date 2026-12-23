@@ -1,0 +1,11 @@
+public class Main{
+    public static void main(String[]args){
+        int[]arr={34,54,67,45,456,354};
+        int sum=0;
+        for(int i=0;i<arr.length;i++){
+            //sum+=arr[i];
+            sum=sum+arr[i];
+        }
+        System.out.println(sum   +   "  is sum of total elemnts");
+    }
+}
